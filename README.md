@@ -18,7 +18,7 @@ Human ships in flavors. Each flavor has its own grammar and standard library, an
 | ------- | --------- | ------ |
 | English | `.eng`    | Stable |
 
-English is the first supported flavor. Regional dialects are source compatible, with known differences in the spelling of `colour`.
+English is the first supported flavor and has been in production for roughly 1,500 years. Regional dialects are source compatible, with known differences in the spelling of `colour`.
 
 ## A larger example
 
