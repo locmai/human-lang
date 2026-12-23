@@ -1,5 +1,8 @@
 # Human
 
+> [!WARNING]
+> This repository ships with AI slop. Hopefully a decent human can review it properly.
+
 Human is a general-purpose, high-level language for expressing intent. It is dynamically typed, garbage collected overnight, and has been running in production for roughly 100,000 years.
 
 ## Hello, world
